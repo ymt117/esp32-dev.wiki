@@ -2,6 +2,7 @@ Welcome to the esp32-dev wiki!
 
 # 環境
 |OS|Windows10|
+|:---:|:---:|
 |開発環境|Arduino IDE ver 1.8.5|
 |ボード|HiLetgo ESP32 ESP-32S NodeMCU開発ボード2.4GHz WiFi + Bluetoothデュアルモード|
 
