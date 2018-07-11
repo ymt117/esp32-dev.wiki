@@ -1,0 +1,15 @@
+# GPSセンサを使用する
+
+1. ESP32のシリアル通信
+
+以下の記事を参考にしました．
+
+[Arduino-ESP32Serial通信](https://qiita.com/T-YOSH/items/0ce41136c535c723affb)
+
+ESP32にはハードウェアシリアルピンが用意されているので，それを使います．
+
+||RX|TX|
+|:---:|:---:|:---:|
+|UART0|GPIO3|GPIO1|
+|UART1|GPIO9|GPIO10|
+|UART2|GPIO16|GPIO17|
