@@ -21,6 +21,8 @@ Welcome to the esp32-dev wiki!
 
 「tools」の中にある「get.exe」を実行する．
 
+2~3分くらいかかった．
+
 処理が終わると「xtensa-esp32-elf」等のファイルが作成される．
 
 Arduino IDEを起動して，ボードの選択で「ESP32 Dev Module」が追加されていることを確認する．
