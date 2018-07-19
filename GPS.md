@@ -14,6 +14,15 @@ ESP32にはハードウェアシリアルピンが用意されているので，
 |UART1|GPIO9|GPIO10|
 |UART2|GPIO16|GPIO17|
 
+### 接続
+|ESP32|GPS|
+|:---:|:---:|
+|5V|5V|
+|GND|GND|
+|GPIO1|RX|
+|GPIO3|TX|
+|NC|1pps|
+
 ### Note
 
 ボードに書き込むときGPSセンサに繋いだままだとうまく書き込めなかった．
